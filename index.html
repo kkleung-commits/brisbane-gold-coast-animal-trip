@@ -5,61 +5,231 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>澳洲布里斯本和黃金海岸動物之旅 | 2027年3月22–27日</title>
 <style>
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.7;color:#222}
-h1{font-size:28px} h2{font-size:22px;margin-top:32px} h3{font-size:18px}
-.badge{display:inline-block;background:#0b6e4f;color:#fff;padding:4px 10px;border-radius:999px;font-size:14px}
-.warn{background:#fff3cd;border:1px solid #e6c200;padding:12px 16px;border-radius:8px}
-table{border-collapse:collapse;width:100%} th,td{border:1px solid #ddd;padding:8px;text-align:left} th{background:#f2f2f2}
-a{color:#0b6e4f}
-footer{margin-top:40px;color:#666;font-size:14px}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f5ee;color:#24302b;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang HK","Microsoft JhengHei",sans-serif;line-height:1.75}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:#1e4d3b;line-height:1.3}
+  a{color:#1e4d3b}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 64px}
+  .hero{background:#1e4d3b;color:#f7f5ee;border-radius:0 0 14px 14px;padding:44px 28px 36px;margin:0 0 24px}
+  .hero h1{color:#f7f5ee;font-size:34px;margin:0 0 12px}
+  .hero p{margin:6px 0;opacity:.95}
+  .badge{display:inline-block;background:#f7f5ee;color:#1e4d3b;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:700}
+  .note{display:inline-block;margin-left:8px;font-size:14px;opacity:.85}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 24px}
+  .stat{background:#fff;border:1px solid #e3ddcd;border-radius:14px;padding:16px;text-align:center}
+  .stat .num{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:#1e4d3b;line-height:1.2}
+  .stat .lbl{font-size:13px;color:#6b726c;margin-top:4px}
+  .card{background:#fff;border:1px solid #e3ddcd;border-radius:14px;padding:22px 24px;margin:0 0 20px}
+  .card h2{font-size:24px;margin:0 0 12px}
+  .card h3{font-size:19px;margin:18px 0 8px}
+  .card ul{margin:8px 0;padding-left:22px}
+  .card li{margin:4px 0}
+  .warn{background:#fff3cd;border:1px solid #d9a400;border-radius:14px;padding:18px 22px;margin:0 0 20px}
+  .warn h2{margin:0 0 8px;font-size:22px}
+  .warn p{margin:6px 0}
+  .day{border-left:5px solid #1e4d3b}
+  .day .tag{display:inline-block;background:#1e4d3b;color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px}
+  .day h3{margin:10px 0 8px;font-size:20px}
+  .koala{color:#1e4d3b;font-weight:700}
+  table{border-collapse:collapse;width:100%;margin:10px 0}
+  th,td{border:1px solid #ddd6c2;padding:9px 10px;text-align:left;vertical-align:top}
+  th{background:#f7f5ee;color:#1e4d3b}
+  .muted{color:#6b726c;font-size:14px}
+  .pill{display:inline-block;background:#eef3ef;border:1px solid #c9d8cc;color:#1e4d3b;border-radius:999px;padding:2px 10px;font-size:13px;margin:2px 4px 2px 0}
+  .check{list-style:none;padding-left:0}
+  .check li{padding-left:26px;position:relative;margin:7px 0}
+  .check li::before{content:"✓";position:absolute;left:0;color:#1e4d3b;font-weight:700}
+  footer{margin-top:32px;color:#6b726c;font-size:14px}
+  @media (max-width:640px){
+    .hero{padding:32px 20px 28px}
+    .hero h1{font-size:27px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .card{padding:18px}
+  }
 </style>
 </head>
 <body>
-<p><span class="badge">版本 v1.0.0 · 2026-12-10</span></p>
-<h1>澳洲布里斯本和黃金海岸動物之旅</h1>
-<p>2027年3月22–27日 · 6日5夜 · 2人 · 主住黃金海岸 Broadbeach</p>
+<div class="wrap">
 
-<div class="warn"><strong>最重要更正：</strong>Lone Pine Koala Sanctuary 自2024年7月1日起已經停止抱樹熊。抱樹熊請靠 Currumbin 同 Paradise Country。</div>
+  <header class="hero">
+    <p><span class="badge">版本 v1.1.0 · 2026-12-10</span><span class="note">展示模式 · 只供閱讀</span></p>
+    <h1>澳洲布里斯本和黃金海岸動物之旅</h1>
+    <p>Brisbane &amp; Gold Coast Animal Trip</p>
+    <p>2027 年 3 月 22–27 日 · 6 日 5 夜 · 2 人 · 主住黃金海岸 Broadbeach</p>
+    <p>去程 CX153 · 回程 CX156 · 抱樹熊係今次行程嘅重點</p>
+  </header>
 
-<h2>航班</h2>
-<ul>
-<li><strong>去程 CX153：</strong>2027年3月21日星期日，香港 23:55 出發 → 3月22日星期一，布里斯本 10:45 到</li>
-<li><strong>回程 CX156：</strong>2027年3月28日星期日，布里斯本 00:50 出發 → 香港 07:20 到</li>
-</ul>
+  <section class="stats" aria-label="行程一覽">
+    <div class="stat"><div class="num">2027-03-22</div><div class="lbl">出發日期（星期一）</div></div>
+    <div class="stat"><div class="num">6 日</div><div class="lbl">5 夜 · 2027-03-22 至 27</div></div>
+    <div class="stat"><div class="num">2 人</div><div class="lbl">同家人一齊去</div></div>
+    <div class="stat"><div class="num">A$742</div><div class="lbl">Muse 空間預算總額</div></div>
+  </section>
 
-<h2>行程一覽</h2>
-<table>
-<tr><th>日期</th><th>重點</th></tr>
-<tr><td>3月22日星期一</td><td>到布里斯本，Airtrain 去黃金海岸入住</td></tr>
-<tr><td>3月23日星期二</td><td>Currumbin Wildlife Sanctuary — 抱樹熊重點日</td></tr>
-<tr><td>3月24日星期三</td><td>Paradise Country — 樹熊體驗</td></tr>
-<tr><td>3月25日星期四</td><td>布里斯本 Lone Pine（近距離體驗，唔可以抱）</td></tr>
-<tr><td>3月26日星期五</td><td>Good Friday，輕鬆日</td></tr>
-<tr><td>3月27日星期六</td><td>黃金海岸上午，下晝返布里斯本，夜晚去機場</td></tr>
-</table>
+  <section class="warn" aria-label="抱樹熊重要更正">
+    <h2>抱樹熊 — 最重要更正</h2>
+    <p><strong>Lone Pine Koala Sanctuary 自 2024 年 7 月 1 日起已經停止抱樹熊</strong>，而家只可以近距離接觸，例如 Koala Moments $35 一位。</p>
+    <p>所以抱樹熊要靠另外兩個動物園：<strong>Currumbin</strong> 同 <strong>Paradise Country</strong>。抱樹熊要身高最少 140cm，職員會當日評估係咪適合，安排以職員當日決定為準，訂位時請再確認。</p>
+  </section>
 
-<h2>抱樹熊</h2>
-<ul>
-<li><strong>Currumbin：</strong>Koala Photo 非會員由 $69 起，身高最少 140cm，職員當日評估；Koala Encounter 由 $149 起</li>
-<li><strong>Paradise Country：</strong>Koala Encounter $99 一位，每日 12:30pm，最多 8 人，6 歲以下唔可以參加</li>
-<li><strong>Lone Pine：</strong>Koala Moments $35，Koala Close Up 由 $39 起，唔可以抱</li>
-</ul>
+  <section class="card">
+    <h2>逐日行程</h2>
 
-<h2>酒店</h2>
-<p>首選 Meriton Suites Broadbeach（大套房，有廚房同洗衣機），其他可考慮 Peppers Broadbeach、Sofitel Gold Coast Broadbeach。</p>
+    <article class="card day">
+      <span class="tag">Day 1</span>
+      <h3>2027 年 3 月 22 日 星期一 — 到達</h3>
+      <ul>
+        <li>10:45 到布里斯本機場，過關、攞行李。</li>
+        <li>Airtrain 去 Helensvale（約 1 小時 20–30 分鐘），再轉 G:link 輕軌去 Broadbeach / Surfers Paradise，全程約 1.5–2 小時。</li>
+        <li>下午入住酒店，輕鬆行沙灘、附近食晚飯，早啲休息。</li>
+        <li>行李多或酒店唔近輕軌站，可改用預約接送車。</li>
+      </ul>
+    </article>
 
-<h2>交通</h2>
-<p>布里斯本機場去黃金海岸：Airtrain 去 Helensvale 約 1 小時 20–30 分鐘，再轉 G:link 輕軌，全程約 1.5–2 小時，成人由 $23.80 起。回程 3 月 27 日夜晚搭 00:50 機，建議用私人接送。</p>
+    <article class="card day">
+      <span class="tag">Day 2 · 抱樹熊重點日</span>
+      <h3>2027 年 3 月 23 日 星期二 — Currumbin Wildlife Sanctuary</h3>
+      <ul>
+        <li>開放時間：9am–4pm，最後入場 3:30pm。</li>
+        <li>成人入場：網上 $70，門口 $77。</li>
+        <li><span class="koala">抱樹熊：Koala Photo 非會員由 $69 起</span>，每日 10:00am–2:00pm。抱樹熊要身高最少 140cm，職員會當日評估。</li>
+        <li>另一選擇：Koala Encounter 非會員由 $149 起，每日 11:00am，最多 12 人。</li>
+        <li>提早網上預約抱樹熊時段，名額有限，賣完就冇。</li>
+        <li>園內仲有餵彩虹吸蜜鸚鵡（8am / 4pm）、袋鼠區同埋其他表演。</li>
+      </ul>
+    </article>
 
-<h2>去澳洲要預備</h2>
-<ul>
-<li>ETA（subclass 601）：香港特區護照喺官方 Australian ETA app 申請，服務費 A$20，每人分開申請</li>
-<li>天氣：3 月大約 20–29°C，帶薄衫、雨褸、防曬、帽同舒服鞋</li>
-<li>插頭：澳洲三腳扁插，要帶轉插；時差比香港快 2 小時</li>
-<li>其他：eSIM、旅遊保險；入境唔可以帶新鮮食物、肉類同植物</li>
-</ul>
+    <article class="card day">
+      <span class="tag">Day 3 · 抱樹熊</span>
+      <h3>2027 年 3 月 24 日 星期三 — Paradise Country</h3>
+      <ul>
+        <li>開放時間：10:00am–3:30pm。</li>
+        <li>入場：由 $59 起，門口貴 $10。</li>
+        <li><span class="koala">Koala Encounter $99 一位</span>，每日 12:30pm，最多 8 人，約 20 分鐘，包一張紀念相。6 歲以下唔可以參加，6–14 歲要大人陪。</li>
+        <li>另有 Wildlife Photos $25 起，Koala Photos 時段 10:00am / 1:30pm。</li>
+        <li>園內有農場表演、袋鼠、餵羊、拖拉機等，適合慢慢行半日。</li>
+      </ul>
+    </article>
 
-<p>詳細行程、票價同預算請睇 <a href="itinerary.md">itinerary.md</a>，版本紀錄請睇 <a href="CHANGELOG.md">CHANGELOG.md</a>。</p>
-<footer>票價、開放時間、航班時間同抱樹熊安排都可能有變，出發前請喺官方網站再確認一次。</footer>
+    <article class="card day">
+      <span class="tag">Day 4</span>
+      <h3>2027 年 3 月 25 日 星期四 — 布里斯本 Lone Pine</h3>
+      <ul>
+        <li>由黃金海岸搭火車去布里斯本，約 1.5 小時單程。</li>
+        <li>Lone Pine Koala Sanctuary 開放時間：每日 9am–5pm。成人入場 $63，家庭票（2 大 3 小）$193。</li>
+        <li><strong>唔可以抱樹熊。</strong>可以參加 Koala Moments $35（10:00am–12:30pm、2:00–3:45pm）或 Koala Close Up 由 $39 起，近距離接觸。</li>
+        <li>園內免費餵袋鼠、餵彩虹吸蜜鸚鵡、猛禽表演同牧羊犬表演。</li>
+        <li>下晝可去 South Bank、布里斯本河邊行下，夜晚返黃金海岸。</li>
+      </ul>
+    </article>
+
+    <article class="card day">
+      <span class="tag">Day 5 · Good Friday</span>
+      <h3>2027 年 3 月 26 日 星期五 — 輕鬆日</h3>
+      <ul>
+        <li>2027 年 3 月 26 日係 Good Friday，昆士蘭學校假期由呢日開始，人會多啲。</li>
+        <li>建議輕鬆啲：Broadbeach 沙灘、Burleigh Heads、Pacific Fair 購物。</li>
+        <li>出發前請確認當日景點同餐廳嘅假期開放時間。</li>
+        <li>夜晚早啲返酒店，準備第 6 日。</li>
+      </ul>
+    </article>
+
+    <article class="card day">
+      <span class="tag">Day 6</span>
+      <h3>2027 年 3 月 27 日 星期六 — 最後一日，返布里斯本</h3>
+      <ul>
+        <li>上午：黃金海岸輕鬆行，食個早午餐，執拾行李，退房。</li>
+        <li>下晝：提早出發返布里斯本，預留足夠時間去機場。</li>
+        <li>夜晚：約 22:00 前到布里斯本機場，搭 <strong>CX156，3 月 28 日 00:50 出發</strong>，香港 07:20 到。</li>
+        <li>回程建議用私人接送，唔好靠尾班火車。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>航班</h2>
+    <table>
+      <tr><th>航班</th><th>時間</th><th>需時</th></tr>
+      <tr><td><strong>去程 CX153</strong></td><td>2027-03-21 星期日，香港 23:55 出發 → 2027-03-22 星期一，布里斯本 10:45 到</td><td>約 8 小時 50 分</td></tr>
+      <tr><td><strong>回程 CX156</strong></td><td>2027-03-28 星期日，布里斯本 00:50 出發 → 香港 07:20 到</td><td>約 8 小時 30 分</td></tr>
+    </table>
+    <p class="muted">另一選擇：CX150 日間 12:15 出發、19:05 到香港，但會少咗 3 月 27 日下晝。</p>
+  </section>
+
+  <section class="card">
+    <h2>交通：布里斯本機場 ↔ 黃金海岸</h2>
+    <table>
+      <tr><th>方式</th><th>時間</th><th>費用 / 備註</th><th>適合</th></tr>
+      <tr><td><strong>Airtrain + G:link 輕軌</strong></td><td>約 1.5–2 小時</td><td>成人由 $23.80 起（Airtrain 去 Helensvale 約 1 小時 20–30 分鐘，再轉輕軌）</td><td>去程首選：平、準時，酒店近輕軌站最方便</td></tr>
+      <tr><td><strong>預約接送車 / 穿梭巴士</strong></td><td>門到門約 1–1.5 小時</td><td>按人收費，價錢視乎供應商；行李多最方便</td><td>行李多、酒店唔近輕軌站</td></tr>
+      <tr><td><strong>私人接送 / 的士</strong></td><td>約 1 小時</td><td>最貴，但門到門、唔使等</td><td>回程首選：3 月 27 日夜晚搭 00:50 機，唔好靠尾班火車</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>酒店：主住黃金海岸 Broadbeach</h2>
+    <p>建議揀 Broadbeach：靜啲、近輕軌同 Pacific Fair。記得揀一房套房、海景同高層，訂嗰陣確認房間面積。</p>
+    <ul>
+      <li><strong>首選：Meriton Suites Broadbeach</strong> — 大套房，有廚房同洗衣機，近海灘同 Pacific Fair。</li>
+      <li>Peppers Broadbeach — 一至三房套房，有廚房同露台。</li>
+      <li>Sofitel Gold Coast Broadbeach — 五星，近海灘。</li>
+      <li>想住熱鬧啲：Hilton Surfers Paradise，有四個泳池。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>三大動物園</h2>
+    <p><span class="pill">Currumbin Wildlife Sanctuary</span><span class="pill">Paradise Country</span><span class="pill">Lone Pine Koala Sanctuary</span></p>
+    <table>
+      <tr><th>動物園</th><th>抱樹熊</th><th>入場（成人）</th><th>開放時間</th></tr>
+      <tr><td><strong>Currumbin Wildlife Sanctuary</strong></td><td>可以抱 — Koala Photo 由 $69 起</td><td>網上 $70 / 門口 $77</td><td>9am–4pm</td></tr>
+      <tr><td><strong>Paradise Country</strong></td><td>Koala Encounter $99，每日 12:30pm</td><td>由 $59 起</td><td>10:00am–3:30pm</td></tr>
+      <tr><td><strong>Lone Pine Koala Sanctuary</strong></td><td>唔可以抱（自 2024-07-01 起停止）</td><td>$63</td><td>9am–5pm</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>預算參考（2 人，澳元）</h2>
+    <p>票價以 2026 年 12 月資料為準，出發前請再確認。</p>
+    <table>
+      <tr><th>項目</th><th>大約</th></tr>
+      <tr><td>Lone Pine 入場（$63 × 2）</td><td>$126</td></tr>
+      <tr><td>Lone Pine Koala Moments（$35 × 2）</td><td>$70</td></tr>
+      <tr><td>Paradise Country 入場（$59 × 2）</td><td>$118</td></tr>
+      <tr><td>Paradise Country Koala Encounter（$99 × 2）</td><td>$198</td></tr>
+      <tr><td>Currumbin 入場（$70 × 2）</td><td>$140</td></tr>
+      <tr><td>Currumbin Koala Photo（$69 × 2）</td><td>$138</td></tr>
+      <tr><td><strong>景點項目小計</strong></td><td><strong>約 $790</strong></td></tr>
+      <tr><td>酒店（5 晚）</td><td>視乎酒店，約 $250–450 / 晚</td></tr>
+      <tr><td>機場交通（Airtrain 來回）</td><td>約 $48 / 人來回起，視乎目的地</td></tr>
+    </table>
+    <p><strong>Muse 空間預算總額：A$742</strong>（空間入面嘅預算總額）。上面景點項目小計約 $790，係按 itinerary.md 逐項相加得出，兩個數字來自唔同計算口徑，呢度如實並列，冇作調整或對帳。</p>
+    <p class="muted">航班、酒店、食飯同其他交通另計。</p>
+  </section>
+
+  <section class="card">
+    <h2>去澳洲要預備</h2>
+    <ul class="check">
+      <li><strong>ETA 簽證：</strong>香港特區護照用 ETA（subclass 601），喺官方 Australian ETA app 申請，服務費 A$20，每人分開申請，唔好經第三方網站。</li>
+      <li><strong>護照：</strong>有效期要夠，出發前檢查。</li>
+      <li><strong>天氣：</strong>3 月布里斯本大約 20–29°C，雨量較多，帶薄衫、雨褸、防曬、帽同舒服鞋。</li>
+      <li><strong>插頭：</strong>澳洲係三腳扁插，香港插唔啱，要帶轉插；電壓 230V。</li>
+      <li><strong>時差：</strong>布里斯本比香港快 2 小時，冇夏令時間。</li>
+      <li><strong>上網：</strong>eSIM / 當地上網卡 / 漫遊。</li>
+      <li><strong>保險：</strong>旅遊保險，尤其醫療保障。</li>
+      <li><strong>入境：</strong>唔可以帶新鮮食物、肉類同植物，要申報；現金超過 A$10,000 要申報。</li>
+      <li><strong>預約：</strong>抱樹熊、酒店、機場接送提早訂，復活節假期人多。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>關於呢一頁</h2>
+    <p>呢一頁係<strong>只供閱讀嘅靜態版本</strong>，唔可以喺上面編輯行程。想改行程、預算或清單，請返去 Muse 入面嘅行程空間編輯。</p>
+    <p>詳細行程請睇 <a href="itinerary.md">itinerary.md</a>，版本紀錄請睇 <a href="CHANGELOG.md">CHANGELOG.md</a>，原始檔案請睇 <a href="https://github.com/kkleung-commits/brisbane-gold-coast-animal-trip">GitHub 儲存庫 kkleung-commits/brisbane-gold-coast-animal-trip</a>。</p>
+  </section>
+
+  <footer>票價、開放時間、航班時間同抱樹熊安排都可能有變，出發前請喺官方網站再確認一次。版本 v1.1.0 · 2026-12-10</footer>
+
+</div>
 </body>
 </html>
